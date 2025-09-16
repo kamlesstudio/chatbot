@@ -1,0 +1,8 @@
+langchain
+langgraph
+faiss-cpu   # or pinecone-client
+openai
+tiktoken
+fastapi
+uvicorn
+python-dotenv
